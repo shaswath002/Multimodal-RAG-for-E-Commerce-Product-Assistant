@@ -8,6 +8,7 @@ const Splash = lazy(() => import('./pages/Splash'))
 const Home = lazy(() => import('./pages/Home'))
 const Login = lazy(() => import('./pages/Login'))
 const Signup = lazy(() => import('./pages/Signup'))
+const ForgotPassword = lazy(() => import('./pages/ForgotPassword'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 const Search = lazy(() => import('./pages/Search'))
 const Category = lazy(() => import('./pages/Category'))
@@ -39,6 +40,7 @@ function App() {
         {/* Login / signup standalone (dark full-page) */}
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
         {/* Main layout */}
         <Route element={<Layout />}>
           <Route path="/" element={<RootRedirect />} />

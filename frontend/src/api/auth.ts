@@ -95,6 +95,26 @@ export async function authChangePassword(old_password: string, new_password: str
   })
 }
 
+export async function authForgotPassword(email: string): Promise<{ ok: boolean; message: string; dev_code?: string }> {
+  return apiClient<{ ok: boolean; message: string; dev_code?: string }>('/api/v1/auth/forgot-password', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email }),
+  })
+}
+
+export async function authResetPassword(
+  email: string,
+  code: string,
+  new_password: string
+): Promise<{ ok: boolean; message: string }> {
+  return apiClient<{ ok: boolean; message: string }>('/api/v1/auth/reset-password', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email, code, new_password }),
+  })
+}
+
 export async function authDeleteAccount(password: string): Promise<void> {
   return apiClient<void>('/api/v1/auth/delete-account', {
     method: 'POST',

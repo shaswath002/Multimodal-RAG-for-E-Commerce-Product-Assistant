@@ -383,3 +383,52 @@ def test_delete_account_cascades_everything(client):
     count = cur.fetchone()[0]
     alerts_conn.close()
     assert count == 0
+
+
+def test_forgot_and_reset_password(client):
+    email = "forgot_user@example.com"
+    client.post(
+        "/api/v1/auth/signup",
+        json={"name": "Forgot User", "email": email, "password": "oldpassword123"},
+    )
+    client.post("/api/v1/auth/logout")
+
+    # Request reset code
+    req_res = client.post("/api/v1/auth/forgot-password", json={"email": email})
+    assert req_res.status_code == 200
+    code = req_res.json().get("dev_code")
+    assert code and len(code) == 6
+
+    # Wrong code rejected
+    bad_reset = client.post(
+        "/api/v1/auth/reset-password",
+        json={"email": email, "code": "000000", "new_password": "newpassword123"},
+    )
+    assert bad_reset.status_code == 400
+
+    # Correct code resets password
+    ok_reset = client.post(
+        "/api/v1/auth/reset-password",
+        json={"email": email, "code": code, "new_password": "newpassword123"},
+    )
+    assert ok_reset.status_code == 200
+
+    # Reusing same code rejected
+    reuse_res = client.post(
+        "/api/v1/auth/reset-password",
+        json={"email": email, "code": code, "new_password": "anotherpassword"},
+    )
+    assert reuse_res.status_code == 400
+
+    # Old password fails, new password succeeds
+    old_login = client.post(
+        "/api/v1/auth/login",
+        json={"email": email, "password": "oldpassword123"},
+    )
+    assert old_login.status_code == 400
+
+    new_login = client.post(
+        "/api/v1/auth/login",
+        json={"email": email, "password": "newpassword123"},
+    )
+    assert new_login.status_code == 200

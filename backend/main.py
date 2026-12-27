@@ -65,6 +65,8 @@ from schemas import (
     SignUpRequest,
     LoginRequest,
     ChangePasswordRequest,
+    ForgotPasswordRequest,
+    ResetPasswordRequest,
     DeleteAccountRequest,
     CartItemPayload,
     SavedItemPayload,
@@ -93,6 +95,8 @@ from services.users_db import (
     init_users_db,
     check_login_rate_limit,
     record_login_attempt,
+    create_password_reset_code,
+    verify_and_reset_password,
     check_signup_rate_limit,
     record_signup_attempt,
     create_user,
@@ -1362,6 +1366,55 @@ async def auth_change_password(
         )
     update_user_password(current_user["id"], payload.new_password)
     return {"ok": True, "message": "Password changed successfully."}
+
+
+@app.post(
+    "/api/v1/auth/forgot-password",
+    tags=["Auth"],
+)
+async def auth_forgot_password(payload: ForgotPasswordRequest):
+    """
+    Request a 6-digit password reset code for an email address.
+    Rate limited to 3 requests per email per hour.
+    """
+    user = get_user_by_email(payload.email)
+    generic_msg = "If an account exists for that email, a 6-digit reset code has been sent."
+    if not user:
+        return {"ok": True, "message": generic_msg}
+
+    res = create_password_reset_code(payload.email)
+    if not res.get("ok"):
+        raise HTTPException(
+            status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+            detail=res.get("message", "Too many reset requests. Please try again later."),
+        )
+
+    from services.notifications import get_notification_provider
+    provider = get_notification_provider("console")
+    await provider.send(
+        payload.email,
+        f"UrbanPick Password Reset Code: {res['code']} (valid for 15 minutes)",
+    )
+
+    out: Dict[str, Any] = {"ok": True, "message": generic_msg}
+    if getattr(settings, "APP_ENV", "dev").strip().lower() == "dev":
+        out["dev_code"] = res["code"]
+    return out
+
+
+@app.post(
+    "/api/v1/auth/reset-password",
+    tags=["Auth"],
+)
+async def auth_reset_password(payload: ResetPasswordRequest):
+    """Reset a user's password using a valid 6-digit reset code."""
+    res = verify_and_reset_password(payload.email, payload.code, payload.new_password)
+    if not res.get("ok"):
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail=res.get("message", "Invalid or expired reset code."),
+        )
+    return {"ok": True, "message": res["message"]}
 
 
 @app.post(

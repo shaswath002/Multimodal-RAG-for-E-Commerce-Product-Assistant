@@ -130,6 +130,21 @@ def init_users_db() -> None:
                 """
             )
             conn.execute(
+                """
+                CREATE TABLE IF NOT EXISTS password_resets (
+                    id TEXT PRIMARY KEY,
+                    email TEXT NOT NULL,
+                    code_hash TEXT NOT NULL,
+                    expires_at TEXT NOT NULL,
+                    created_at TEXT NOT NULL,
+                    used INTEGER NOT NULL DEFAULT 0
+                )
+                """
+            )
+            conn.execute(
+                "CREATE INDEX IF NOT EXISTS idx_password_resets_email ON password_resets(email, created_at)"
+            )
+            conn.execute(
                 "CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id)"
             )
             conn.execute(
@@ -334,6 +349,109 @@ def update_user_password(user_id: str, new_password: str) -> bool:
                 (new_hash, user_id),
             )
             return cur.rowcount > 0
+    finally:
+        conn.close()
+
+
+def create_password_reset_code(email: str) -> Dict[str, Any]:
+    """
+    Generate a 6-digit password reset code valid for 15 minutes.
+    Rate limited to 3 requests per email per hour.
+    """
+    norm_email = email.strip().lower()
+    now = datetime.now(timezone.utc)
+    one_hour_ago = (now - timedelta(hours=1)).isoformat()
+
+    conn = get_db_connection()
+    try:
+        cur = conn.execute(
+            """
+            SELECT COUNT(*) as cnt FROM password_resets
+            WHERE email = ? AND created_at >= ?
+            """,
+            (norm_email, one_hour_ago),
+        )
+        row = cur.fetchone()
+        if (row["cnt"] if row else 0) >= 3:
+            return {
+                "ok": False,
+                "rate_limited": True,
+                "message": "Too many reset requests. Please try again later.",
+            }
+
+        code = f"{secrets.randbelow(1000000):06d}"
+        code_hash = hashlib.sha256(code.encode("utf-8")).hexdigest()
+        reset_id = f"rst-{secrets.token_hex(8)}"
+        created_at = now.isoformat()
+        expires_at = (now + timedelta(minutes=15)).isoformat()
+
+        with conn:
+            conn.execute(
+                """
+                INSERT INTO password_resets (id, email, code_hash, expires_at, created_at, used)
+                VALUES (?, ?, ?, ?, ?, 0)
+                """,
+                (reset_id, norm_email, code_hash, expires_at, created_at),
+            )
+        return {"ok": True, "code": code, "expires_at": expires_at}
+    finally:
+        conn.close()
+
+
+def verify_and_reset_password(email: str, code: str, new_password: str) -> Dict[str, Any]:
+    """
+    Verify a 6-digit reset code, update the user's password, mark the code used,
+    and invalidate existing sessions for that user.
+    """
+    norm_email = email.strip().lower()
+    clean_code = code.strip()
+    if not clean_code:
+        return {"ok": False, "message": "Reset code is required."}
+
+    code_hash = hashlib.sha256(clean_code.encode("utf-8")).hexdigest()
+    now_iso = datetime.now(timezone.utc).isoformat()
+
+    conn = get_db_connection()
+    try:
+        user_row = conn.execute(
+            "SELECT id FROM users WHERE email = ? COLLATE NOCASE",
+            (norm_email,),
+        ).fetchone()
+        if not user_row:
+            return {"ok": False, "message": "Invalid or expired reset code."}
+
+        reset_row = conn.execute(
+            """
+            SELECT id, code_hash, expires_at, used FROM password_resets
+            WHERE email = ? AND used = 0
+            ORDER BY created_at DESC LIMIT 1
+            """,
+            (norm_email,),
+        ).fetchone()
+        if not reset_row:
+            return {"ok": False, "message": "Invalid or expired reset code."}
+
+        if reset_row["expires_at"] < now_iso:
+            return {"ok": False, "message": "Reset code has expired. Request a new one."}
+
+        if not secrets.compare_digest(reset_row["code_hash"], code_hash):
+            return {"ok": False, "message": "Invalid or expired reset code."}
+
+        new_hash = hash_password(new_password)
+        with conn:
+            conn.execute(
+                "UPDATE users SET password_hash = ? WHERE id = ?",
+                (new_hash, user_row["id"]),
+            )
+            conn.execute(
+                "UPDATE password_resets SET used = 1 WHERE id = ?",
+                (reset_row["id"],),
+            )
+            conn.execute(
+                "DELETE FROM sessions WHERE user_id = ?",
+                (user_row["id"],),
+            )
+        return {"ok": True, "message": "Password has been reset successfully."}
     finally:
         conn.close()
 
