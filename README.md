@@ -6,11 +6,30 @@ Designed with a calm, high-efficiency editorial interface (inspired by classical
 
 ---
 
+## Screenshots & Working Examples
+
+### Home Page — Multimodal Search & Good Deals
+![UrbanPick Home Page](Docs/screenshots/home.png)
+
+### Category Browsing & Dynamic Filters (Shoes — 100 Products)
+![UrbanPick Shoes Category](Docs/screenshots/category-shoes.png)
+
+### Product Detail & Fake-Discount Verification
+![UrbanPick Product Price Analysis](Docs/screenshots/product-price-analysis.png)
+
+### Grounded AI Search Example (`smartwatch under 5000`)
+![UrbanPick AI Search Example](Docs/screenshots/search-example.png)
+
+### Smart Cross-Category Budget Planner (`₹10,000` Mix)
+![UrbanPick Budget Planner](Docs/screenshots/budget-planner.png)
+
+---
+
 ## Features
 
 ### 1. Multimodal Product Discovery
 - **Text & Visual Search:** Search with free-form queries, natural language, or upload an image to find visually and semantically similar items using dual text/image vector embeddings.
-- **Category Agnostic:** Fully supports dynamic catalogs across **Clothing, Shoes, Watches, Electronics, Home, Beauty, Sports**, and more. No hardcoded category assumptions.
+- **Category Agnostic:** Fully supports dynamic catalogs across **Clothing, Shoes, Watches, Electronics, Home, Sports**, and more. No hardcoded category assumptions.
 - **Search Refinement:** Iteratively refine photo uploads with text constraints (e.g., photo of a shoe + "under 3000").
 
 ### 2. Conversational Shopping Assistant
