@@ -39,7 +39,8 @@ export default function ProductImage({ imageUrl, title, category, credit }: Prop
           width: '100%',
           aspectRatio: '1 / 1',
           borderRadius: 'var(--r-xl)',
-          backgroundColor: 'var(--tile)',
+          backgroundColor: hasImage ? '#ffffff' : 'var(--tile)',
+          padding: hasImage ? '16px' : 0,
           border: '1px solid var(--line)',
           overflow: 'hidden',
           display: 'flex',
@@ -56,7 +57,7 @@ export default function ProductImage({ imageUrl, title, category, credit }: Prop
             width={600}
             height={600}
             onError={() => setImgError(true)}
-            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            style={{ width: '100%', height: '100%', objectFit: 'contain' }}
           />
         ) : (
           <CategoryIcon category={category} />
@@ -85,7 +86,7 @@ export default function ProductImage({ imageUrl, title, category, credit }: Prop
           ) : (
             credit.photographer
           )}{' '}
-          / Pexels
+          / {credit.source || 'Source'}
         </p>
       )}
     </div>

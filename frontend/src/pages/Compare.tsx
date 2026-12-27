@@ -649,7 +649,7 @@ export default function Compare() {
                           <img
                             src={d.product.image_url}
                             alt={d.product.title}
-                            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                            style={{ width: '100%', height: '100%', objectFit: 'contain', backgroundColor: '#ffffff', padding: '8px' }}
                           />
                         ) : (
                           <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>

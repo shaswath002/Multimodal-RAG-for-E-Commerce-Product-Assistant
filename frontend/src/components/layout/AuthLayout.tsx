@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
+import UrbanPickLogo from '../ui/UrbanPickLogo'
 
 interface Props {
   children: ReactNode
@@ -33,12 +34,10 @@ export default function AuthLayout({ children }: Props) {
       <div className="auth-page-sweep" aria-hidden="true" />
       <div className="auth-page-sweep-loop" aria-hidden="true" />
 
-      {/* Wordmark above the card */}
+      {/* Brand logo above the card */}
       <Link
         to="/"
-        className="wordmark"
         style={{
-          color: '#ffffff',
           textDecoration: 'none',
           marginBottom: '2rem',
           position: 'relative',
@@ -46,7 +45,7 @@ export default function AuthLayout({ children }: Props) {
         }}
         aria-label="UrbanPick home"
       >
-        URBANPICK
+        <UrbanPickLogo size="lg" showTagline />
       </Link>
 
       {/* Card */}

@@ -1,0 +1,702 @@
+[
+  {
+    "product_id": "cloth-levi-s-men-s-regular-fit-cotton-crew-neck-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-puma-men-s-regular-fit-logo-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-nike-men-s-dri-fit-training-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-adidas-men-s-essentials-single-jersey-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-u-s-polo-assn-men-s-slim-fit-polo-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-allen-solly-men-s-regular-fit-polo-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-van-heusen-men-s-slim-fit-cotton-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-jack-jones-men-s-slim-fit-printed-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-roadster-men-s-pure-cotton-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-hrx-by-hrithik-roshan-men-s-rapid-dry-active-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-wrangler-men-s-regular-fit-graphic-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-uniqlo-men-s-supima-cotton-crew-neck-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-tommy-hilfiger-men-s-slim-fit-polo-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-flying-machine-men-s-regular-fit-henley-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-peter-england-men-s-slim-fit-formal-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-van-heusen-men-s-regular-fit-formal-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-louis-philippe-men-s-slim-fit-cotton-formal-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-allen-solly-men-s-regular-fit-checked-casual-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-raymond-men-s-regular-fit-cotton-formal-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-arrow-men-s-slim-fit-formal-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-levi-s-men-s-regular-fit-casual-denim-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-u-s-polo-assn-men-s-slim-fit-casual-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-jack-jones-men-s-slim-fit-casual-linen-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-fabindia-men-s-cotton-kurta-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-wrangler-men-s-regular-fit-checked-flannel-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-roadster-men-s-casual-printed-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-levi-s-men-s-511-slim-fit-jeans",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-levi-s-men-s-501-original-fit-jeans",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-wrangler-men-s-slim-fit-stretch-jeans",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-lee-men-s-slim-fit-jeans",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-flying-machine-men-s-slim-fit-jeans",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-pepe-jeans-men-s-tapered-fit-jeans",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-jack-jones-men-s-skinny-fit-jeans",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-raymond-men-s-slim-fit-formal-trousers",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-van-heusen-men-s-regular-fit-formal-trousers",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-peter-england-men-s-slim-fit-formal-trousers",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-allen-solly-men-s-regular-fit-chinos",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-u-s-polo-assn-men-s-slim-fit-chinos",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-puma-men-s-regular-fit-track-pants",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-adidas-men-s-tiro-training-track-pants",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-biba-women-s-cotton-straight-kurta",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-w-women-s-cotton-anarkali-kurta",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-libas-women-s-embroidered-kurta-with-palazzo",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-aurelia-women-s-printed-cotton-kurta",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-global-desi-women-s-floral-print-kurta",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-fabindia-women-s-cotton-block-print-kurta",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-anouk-women-s-ethnic-motifs-kurta-set",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-sangria-women-s-embroidered-anarkali-kurta-set",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-soch-women-s-printed-silk-blend-saree",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-libas-women-s-cotton-printed-kurta-set",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-vishudh-women-s-printed-straight-kurta",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-rangriti-women-s-cotton-printed-kurta",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-meena-bazaar-women-s-embroidered-cotton-silk-saree",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-indo-era-women-s-printed-cotton-dupatta-kurta-set",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-h-m-women-s-cotton-wrap-dress",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-zara-women-s-floral-print-midi-dress",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-vero-moda-women-s-fit-and-flare-dress",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-only-women-s-solid-casual-dress",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-tokyo-talkies-women-s-floral-skater-dress",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-harpa-women-s-casual-ribbed-top",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-levi-s-women-s-regular-fit-graphic-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-puma-women-s-regular-fit-logo-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-max-women-s-floral-print-top",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-marks-spencer-women-s-cotton-striped-top",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-mango-women-s-linen-blend-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-uniqlo-women-s-airism-cotton-oversized-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-levi-s-men-s-trucker-denim-jacket",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-nike-men-s-sportswear-club-fleece-pullover-hoodie",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-adidas-men-s-essentials-fleece-hoodie",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-puma-men-s-regular-fit-zip-up-hoodie",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-jack-jones-men-s-bomber-jacket",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-wrangler-men-s-regular-fit-denim-jacket",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-roadster-men-s-hooded-sweatshirt",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-u-s-polo-assn-men-s-quilted-puffer-jacket",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-the-north-face-men-s-resolve-rain-jacket",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-quechua-men-s-hiking-waterproof-jacket",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-vero-moda-women-s-denim-jacket",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-h-m-women-s-oversized-zip-hoodie",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-nike-men-s-dri-fit-training-shorts",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-adidas-men-s-designed-2-move-training-shorts",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-puma-women-s-high-waist-training-tights",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-nike-women-s-dri-fit-sports-bra",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-hrx-men-s-rapid-dry-track-pants",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-domyos-women-s-fitness-leggings",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-kalenji-men-s-running-breathable-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-under-armour-men-s-tech-2-0-short-sleeve-t-shirt",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-reebok-men-s-training-essentials-shorts",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-skechers-women-s-go-walk-joy-track-pants",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-jockey-men-s-cotton-brief-pack-of-2",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-jockey-men-s-cotton-round-neck-vest-pack-of-2",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-van-heusen-men-s-cotton-boxer-shorts-pack-of-2",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-jockey-women-s-cotton-seamless-t-shirt-bra",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-enamor-women-s-cotton-hipster-briefs-pack-of-3",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-clovia-women-s-cotton-night-suit-set",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-bummer-men-s-printed-cotton-pyjama",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-zivame-women-s-padded-wirefree-t-shirt-bra",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-allen-solly-men-s-cotton-pullover-sweater",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-peter-england-men-s-wool-blend-v-neck-sweater",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-monte-carlo-men-s-pure-wool-cardigan",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "cloth-fabindia-women-s-wool-blend-cardigan",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  }
+]

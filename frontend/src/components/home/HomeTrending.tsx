@@ -23,7 +23,7 @@ export default function HomeTrending() {
           title="Trending now"
           action={
             <Link
-              to="/category/electronics"
+              to="/search"
               style={{ display: 'flex', alignItems: 'center', gap: '4px', textDecoration: 'none', color: 'inherit' }}
             >
               Show all <ArrowRight size={14} strokeWidth={1.5} />

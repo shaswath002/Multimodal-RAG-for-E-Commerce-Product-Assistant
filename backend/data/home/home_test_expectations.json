@@ -1,0 +1,702 @@
+[
+  {
+    "product_id": "home-samsung-183l-single-door",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-236l-double-door",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-653l-side-by-side",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-185l-single-door",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-242l-double-door",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-655l-side-by-side",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-whirlpool-192l-single-door",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-whirlpool-265l-double-door",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-godrej-180l-single-door",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-godrej-244l-double-door",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-haier-190l-single-door",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-haier-237l-double-door",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-7kg-top-load",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-8kg-front-load",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-7kg-top-load",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-8kg-front-load",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-whirlpool-7kg-top-load",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-whirlpool-7-5kg-semi-automatic",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-bosch-7kg-front-load",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-bosch-7kg-top-load",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-ifb-6kg-front-load",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-ifb-8kg-front-load",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-godrej-7kg-semi-automatic",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-haier-6-5kg-top-load",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-32-inch-hd-smart-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-43-inch-crystal-4k-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-55-inch-crystal-4k-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-32-inch-hd-smart-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-43-inch-4k-uhd-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-55-inch-4k-uhd-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-sony-bravia-43-inch-4k-google-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-sony-bravia-55-inch-4k-google-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-xiaomi-32-inch-a-series-hd-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-xiaomi-55-inch-x-series-4k-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-tcl-43-inch-4k-google-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-oneplus-43-inch-y-series-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-vu-55-inch-gloled-4k-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-acer-50-inch-4k-google-tv",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-apple-iphone-15-128gb",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-apple-iphone-16-128gb",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-galaxy-m35-5g",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-galaxy-a55-5g",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-galaxy-s24-5g",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-oneplus-nord-ce4",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-oneplus-12r",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-xiaomi-redmi-note-13-5g",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-xiaomi-redmi-13c-5g",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-realme-narzo-70-pro-5g",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-vivo-t3-5g",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-motorola-edge-50-fusion",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-nothing-phone-2a",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-poco-x6-pro-5g",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-beetel-m59-corded-phone",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-beetel-b17-corded-phone",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-beetel-x90-cordless-phone",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-panasonic-kx-ts880-corded-phone",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-panasonic-kx-ts500-corded-phone",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-panasonic-kx-tg3411-cordless-phone",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-gigaset-a270-cordless-phone",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-binatone-concept-800-corded-phone",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-tp-link-archer-c6-ac1200-router",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-tp-link-tl-wr841n-router",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-tp-link-archer-ax10-wifi-6-router",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-tp-link-deco-e4-mesh-system",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-tp-link-tl-wa850re-range-extender",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-d-link-dir-615-router",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-d-link-dir-825-ac1200-router",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-netgear-r6120-ac1200-router",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-tenda-ac10-ac1200-router",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-tenda-n301-router",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-asus-rt-ax53u-wifi-6-router",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-mercusys-mr70x-wifi-6-router",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-preethi-zodiac-mg-218",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-bajaj-rex-500w",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-philips-hl7756-750w",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-sujata-dynamix-900w",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-prestige-iris-750w",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-samsung-ms23a3513ak-23l",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-lg-mc2846bg-28l-convection",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-ifb-30brc2-30l-convection",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-bajaj-1701-mt-17l",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-prestige-pic-20-induction",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-philips-hd4928-induction",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-pigeon-cruise-induction",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-prestige-marvel-3-burner-gas-stove",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-prestige-pkoss-1-5l-kettle",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-pigeon-amaze-plus-1-5l-kettle",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-philips-hd2582-pop-up-toaster",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-prestige-pgmfb-sandwich-toaster",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-philips-hd9200-air-fryer",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-havells-prolife-digi-air-fryer",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-morphy-richards-28-rss-otg",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-bajaj-majesty-1603-t-otg",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-kent-grand-plus-water-purifier",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-eureka-forbes-aquaguard-delight-water-purifier",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-pureit-copper-plus-water-purifier",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-elica-60cm-autoclean-chimney",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-faber-60cm-autoclean-chimney",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-ao-smith-z9-green-ro-water-purifier",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "home-kutchina-60cm-kitchen-chimney",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  }
+]

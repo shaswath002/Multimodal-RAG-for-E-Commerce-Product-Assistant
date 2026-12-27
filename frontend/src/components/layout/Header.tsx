@@ -10,11 +10,11 @@ import {
   Watch,
   Cpu,
   Home,
-  Sparkles,
   Dumbbell,
   MoreHorizontal,
 } from 'lucide-react'
 import MobileDrawer from './MobileDrawer'
+import UrbanPickLogo from '../ui/UrbanPickLogo'
 import { useCartStore } from '../../store/cart'
 import { useAuthStore } from '../../store/auth'
 
@@ -24,7 +24,6 @@ const NAV_LINKS = [
   { label: 'Watches', href: '/category/watches', Icon: Watch },
   { label: 'Electronics', href: '/category/electronics', Icon: Cpu },
   { label: 'Home', href: '/category/home', Icon: Home },
-  { label: 'Beauty', href: '/category/beauty', Icon: Sparkles },
   { label: 'Sports', href: '/category/sports', Icon: Dumbbell },
   { label: 'More', href: '/category/more', Icon: MoreHorizontal },
 ]
@@ -58,14 +57,13 @@ export default function Header() {
           className="container flex items-center justify-between"
           style={{ height: 60 }}
         >
-          {/* Wordmark */}
+          {/* Brand logo */}
           <Link
             to="/"
-            className="wordmark"
-            style={{ color: 'var(--on-dark)', textDecoration: 'none', flexShrink: 0 }}
+            style={{ textDecoration: 'none', flexShrink: 0, display: 'inline-flex', alignItems: 'center' }}
             aria-label="UrbanPick home"
           >
-            URBANPICK
+            <UrbanPickLogo size="sm" />
           </Link>
 
           {/* Desktop nav */}
@@ -74,7 +72,7 @@ export default function Header() {
             aria-label="Main navigation"
             ref={megaRef}
           >
-            {NAV_LINKS.slice(0, 7).map(({ label, href }) => (
+            {NAV_LINKS.slice(0, 6).map(({ label, href }) => (
               <Link
                 key={label}
                 to={href}

@@ -747,14 +747,26 @@ def _cleanup_browse_fixtures(client):
         client.delete(f"/api/v1/products/{p['product_id']}")
 
 
+def _get_all_browse(client, query: str):
+    items = []
+    offset = 0
+    sep = "&" if "?" in query else "?"
+    while True:
+        resp = client.get(f"{query}{sep}limit=100&offset={offset}")
+        assert resp.status_code == 200
+        data = resp.json()
+        items.extend(data["items"])
+        if len(items) >= data["total"] or not data["items"]:
+            break
+        offset += 100
+    return items
+
+
 def test_browse_products_category_filter(client):
     print("\n--- 5a. Browse: category filter ---")
     _ingest_browse_fixtures(client)
     try:
-        resp = client.get("/api/v1/products?category=clothing")
-        assert resp.status_code == 200
-        data = resp.json()
-        items = data["items"]
+        items = _get_all_browse(client, "/api/v1/products?category=clothing")
         pids = [item["product_id"] for item in items]
         assert "test-browse-clothing-1" in pids
         assert "test-browse-clothing-2" in pids
@@ -771,10 +783,7 @@ def test_browse_products_price_range(client):
     print("\n--- 5b. Browse: min_price and max_price filter ---")
     _ingest_browse_fixtures(client)
     try:
-        resp = client.get("/api/v1/products?min_price=1000&max_price=3000&limit=100")
-        assert resp.status_code == 200
-        data = resp.json()
-        items = data["items"]
+        items = _get_all_browse(client, "/api/v1/products?min_price=1000&max_price=3000")
         pids = [item["product_id"] for item in items]
         assert "test-browse-clothing-1" in pids
         assert "test-browse-watches-1" in pids
@@ -792,9 +801,7 @@ def test_browse_products_sort_order(client):
     _ingest_browse_fixtures(client)
     try:
         # Sort price_asc
-        resp_asc = client.get("/api/v1/products?sort=price_asc&limit=100")
-        assert resp_asc.status_code == 200
-        items_asc = resp_asc.json()["items"]
+        items_asc = _get_all_browse(client, "/api/v1/products?sort=price_asc")
         test_asc = [it for it in items_asc if it["product_id"].startswith("test-browse-")]
         assert len(test_asc) >= 2
         prices_asc = [it["current_price"] for it in test_asc]
@@ -802,9 +809,7 @@ def test_browse_products_sort_order(client):
         assert test_asc[0]["product_id"] == "test-browse-clothing-2"
 
         # Sort price_desc
-        resp_desc = client.get("/api/v1/products?sort=price_desc&limit=100")
-        assert resp_desc.status_code == 200
-        items_desc = resp_desc.json()["items"]
+        items_desc = _get_all_browse(client, "/api/v1/products?sort=price_desc")
         test_desc = [it for it in items_desc if it["product_id"].startswith("test-browse-")]
         assert len(test_desc) >= 2
         prices_desc = [it["current_price"] for it in test_desc]
@@ -822,9 +827,7 @@ def test_browse_products_sort_order(client):
         assert test_rating[0]["product_id"] == "test-browse-shoes-1"
 
         # Sort discount
-        resp_disc = client.get("/api/v1/products?sort=discount&limit=100")
-        assert resp_disc.status_code == 200
-        items_disc = resp_disc.json()["items"]
+        items_disc = _get_all_browse(client, "/api/v1/products?sort=discount")
         test_disc = [it for it in items_disc if it["product_id"].startswith("test-browse-")]
         assert len(test_disc) >= 2
         discounts = [it["discount"] for it in test_disc]
@@ -911,11 +914,11 @@ def test_categories_endpoint_counts(client):
         cats = resp.json()
         assert isinstance(cats, list)
         slugs = [c["slug"] for c in cats]
-        expected_fixed = ["clothing", "shoes", "watches", "electronics", "home", "beauty", "sports"]
+        expected_fixed = ["clothing", "shoes", "watches", "electronics", "home", "sports"]
         for expected in expected_fixed:
             assert expected in slugs, f"Expected category '{expected}' not found in {slugs}"
 
-        assert slugs[:7] == expected_fixed, f"Categories not in expected order: {slugs[:7]}"
+        assert slugs[:6] == expected_fixed, f"Categories not in expected order: {slugs[:6]}"
 
         cat_map = {c["slug"]: c["product_count"] for c in cats}
         assert cat_map["clothing"] >= 2

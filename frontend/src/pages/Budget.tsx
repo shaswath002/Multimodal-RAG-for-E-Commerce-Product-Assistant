@@ -708,7 +708,7 @@ function BudgetItemRow({ item, isInCompare, onToggleCompare }: BudgetItemRowProp
               src={item.image_url}
               alt={item.title}
               onError={() => setImgFailed(true)}
-              style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+              style={{ width: '100%', height: '100%', objectFit: 'contain', backgroundColor: '#ffffff', padding: '6px' }}
             />
           ) : (
             <ImageIcon size={22} color="var(--text-muted, #9ca3af)" />
@@ -853,7 +853,7 @@ function CompactItemRow({ item, isInCompare, onToggleCompare }: BudgetItemRowPro
               src={item.image_url}
               alt={item.title}
               onError={() => setImgFailed(true)}
-              style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+              style={{ width: '100%', height: '100%', objectFit: 'contain', backgroundColor: '#ffffff', padding: '6px' }}
             />
           ) : (
             <ImageIcon size={16} color="var(--text-muted, #9ca3af)" />

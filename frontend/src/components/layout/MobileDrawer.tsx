@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { X, User as UserIcon, LogOut } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { useAuthStore } from '../../store/auth'
+import UrbanPickLogo from '../ui/UrbanPickLogo'
 
 interface NavLink {
   label: string
@@ -75,9 +76,7 @@ export default function MobileDrawer({ open, onClose, links }: Props) {
           className="flex items-center justify-between"
           style={{ marginBottom: '2rem' }}
         >
-          <span className="wordmark" style={{ color: 'var(--on-dark)' }}>
-            URBANPICK
-          </span>
+          <UrbanPickLogo size="sm" />
           <button
             aria-label="Close menu"
             onClick={onClose}

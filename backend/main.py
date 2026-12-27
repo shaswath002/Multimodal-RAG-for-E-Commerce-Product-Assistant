@@ -598,7 +598,6 @@ FIXED_CATEGORIES: List[str] = [
     "Watches",
     "Electronics",
     "Home",
-    "Beauty",
     "Sports",
 ]
 
@@ -613,7 +612,7 @@ async def list_categories():
     Get top-level categories with product counts.
 
     Sorted in fixed order:
-    Clothing, Shoes, Watches, Electronics, Home, Beauty, Sports,
+    Clothing, Shoes, Watches, Electronics, Home, Sports,
     followed by any other categories alphabetically.
     """
     raw = await run_in_threadpool(retriever.collection.get, include=["metadatas"])
@@ -626,7 +625,7 @@ async def list_categories():
         cat_str = str(meta.get("category", "")).strip()
         if not cat_str:
             continue
-        top_cat = cat_str.split(" / ")[0].strip()
+        top_cat = cat_str.split(" - ")[0].split(" / ")[0].strip()
         if top_cat:
             counts[top_cat] = counts.get(top_cat, 0) + 1
 
@@ -1691,12 +1690,14 @@ async def trigger_phone_otp(payload: SendPhoneOtpSchema):
             status_code=status.HTTP_429_TOO_MANY_REQUESTS,
             detail=result.get("message", "Too many OTP requests. Please wait."),
         )
-    return {
+    res_payload: Dict[str, Any] = {
         "ok": True,
         "message": "Verification code generated and sent.",
         "expires_at": result["expires_at"],
-        "code": result.get("code"),  # surfaced for dev/testing convenience
     }
+    if getattr(settings, "APP_ENV", "dev").strip().lower() == "dev":
+        res_payload["code"] = result.get("code")  # surfaced only in dev mode
+    return res_payload
 
 
 @app.post("/api/v1/phone/verify-otp", tags=["Alerts"])

@@ -265,13 +265,33 @@ def seeded(_retriever: VectorRetriever) -> VectorRetriever:
 @pytest.fixture(scope="module")
 def client(seeded: VectorRetriever) -> TestClient:
     """TestClient with no-op lifespan (no encoder loaded)."""
-    with TestClient(app, raise_server_exceptions=True) as c:
-        yield c
+    prev_enabled = app.state.limiter.enabled
+    app.state.limiter.enabled = False
+    try:
+        with TestClient(app, raise_server_exceptions=True) as c:
+            yield c
+    finally:
+        app.state.limiter.enabled = prev_enabled
 
 
 # ---------------------------------------------------------------------------
 # Utility
 # ---------------------------------------------------------------------------
+
+
+def _get_all(client: TestClient, query: str) -> list[dict]:
+    items: list[dict] = []
+    offset = 0
+    sep = "&" if "?" in query else "?"
+    while True:
+        resp = client.get(f"{query}{sep}limit=100&offset={offset}")
+        assert resp.status_code == 200
+        data = resp.json()
+        items.extend(data["items"])
+        if len(items) >= data["total"] or not data["items"]:
+            break
+        offset += 100
+    return items
 
 
 def _browse_items(resp_json: dict, prefix: str = "browse-test-") -> list[dict]:
@@ -285,27 +305,23 @@ def _browse_items(resp_json: dict, prefix: str = "browse-test-") -> list[dict]:
 
 
 def test_category_filter_clothing(client: TestClient):
-    resp = client.get("/api/v1/products?category=clothing&limit=100")
-    assert resp.status_code == 200
-    data = resp.json()
-    ids = {it["product_id"] for it in data["items"]}
+    all_items = _get_all(client, "/api/v1/products?category=clothing")
+    ids = {it["product_id"] for it in all_items}
     assert "browse-test-clothing-1" in ids
     assert "browse-test-clothing-2" in ids
     assert "browse-test-clothing-3" in ids
     assert "browse-test-shoes-1" not in ids
     assert "browse-test-watches-1" not in ids
-    for it in data["items"]:
+    for it in all_items:
         assert "clothing" in it["category"].lower()
-    print(f"\n[OK] category=clothing: {len(data['items'])} items")
+    print(f"\n[OK] category=clothing: {len(all_items)} items")
 
 
 def test_category_filter_case_insensitive(client: TestClient):
-    resp_upper = client.get("/api/v1/products?category=SHOES&limit=100")
-    resp_lower = client.get("/api/v1/products?category=shoes&limit=100")
-    assert resp_upper.status_code == 200
-    assert resp_lower.status_code == 200
-    ids_u = {it["product_id"] for it in resp_upper.json()["items"]}
-    ids_l = {it["product_id"] for it in resp_lower.json()["items"]}
+    items_u = _get_all(client, "/api/v1/products?category=SHOES")
+    items_l = _get_all(client, "/api/v1/products?category=shoes")
+    ids_u = {it["product_id"] for it in items_u}
+    ids_l = {it["product_id"] for it in items_l}
     assert ids_u == ids_l
     assert "browse-test-shoes-1" in ids_u
     assert "browse-test-shoes-2" in ids_u
@@ -318,9 +334,7 @@ def test_category_filter_case_insensitive(client: TestClient):
 
 
 def test_price_min_filter(client: TestClient):
-    resp = client.get("/api/v1/products?min_price=5000&limit=100")
-    assert resp.status_code == 200
-    items = resp.json()["items"]
+    items = _get_all(client, "/api/v1/products?min_price=5000")
     for it in items:
         assert it["current_price"] >= 5000.0
     ids = {it["product_id"] for it in items}
@@ -332,9 +346,7 @@ def test_price_min_filter(client: TestClient):
 
 
 def test_price_max_filter(client: TestClient):
-    resp = client.get("/api/v1/products?max_price=1500&limit=100")
-    assert resp.status_code == 200
-    items = resp.json()["items"]
+    items = _get_all(client, "/api/v1/products?max_price=1500")
     for it in items:
         assert it["current_price"] <= 1500.0
     ids = {it["product_id"] for it in items}
@@ -346,9 +358,7 @@ def test_price_max_filter(client: TestClient):
 
 
 def test_price_range_combined(client: TestClient):
-    resp = client.get("/api/v1/products?min_price=2000&max_price=5000&limit=100")
-    assert resp.status_code == 200
-    items = resp.json()["items"]
+    items = _get_all(client, "/api/v1/products?min_price=2000&max_price=5000")
     for it in items:
         assert 2000.0 <= it["current_price"] <= 5000.0
     ids = {it["product_id"] for it in items}
@@ -366,9 +376,8 @@ def test_price_range_combined(client: TestClient):
 
 
 def test_sort_price_asc(client: TestClient):
-    resp = client.get("/api/v1/products?sort=price_asc&limit=100")
-    assert resp.status_code == 200
-    items = _browse_items(resp.json())
+    all_items = _get_all(client, "/api/v1/products?sort=price_asc")
+    items = _browse_items({"items": all_items})
     assert len(items) == len(BROWSE_PRODUCTS)
     prices = [it["current_price"] for it in items]
     assert prices == sorted(prices), f"price_asc not sorted: {prices}"
@@ -377,9 +386,8 @@ def test_sort_price_asc(client: TestClient):
 
 
 def test_sort_price_desc(client: TestClient):
-    resp = client.get("/api/v1/products?sort=price_desc&limit=100")
-    assert resp.status_code == 200
-    items = _browse_items(resp.json())
+    all_items = _get_all(client, "/api/v1/products?sort=price_desc")
+    items = _browse_items({"items": all_items})
     prices = [it["current_price"] for it in items]
     assert prices == sorted(prices, reverse=True), f"price_desc not sorted: {prices}"
     assert items[0]["product_id"] == "browse-test-shoes-2"  # 9999 most expensive
@@ -490,7 +498,7 @@ def test_categories_endpoint(client: TestClient):
         assert cat["slug"] == cat["label"].lower()
 
     by_slug = {c["slug"]: c for c in cats}
-    for expected in ("clothing", "shoes", "watches", "electronics", "home", "beauty", "sports"):
+    for expected in ("clothing", "shoes", "watches", "electronics", "home", "sports"):
         assert expected in by_slug, f"Missing: {expected}"
 
     # Our seeded products contribute
@@ -501,7 +509,7 @@ def test_categories_endpoint(client: TestClient):
 
     # Fixed order preserved
     slugs = [c["slug"] for c in cats]
-    fixed = ["clothing", "shoes", "watches", "electronics", "home", "beauty", "sports"]
+    fixed = ["clothing", "shoes", "watches", "electronics", "home", "sports"]
     positions = [slugs.index(s) for s in fixed if s in slugs]
     assert positions == sorted(positions), "Fixed category order violated"
     print(f"\n[OK] /api/v1/categories: {len(cats)} cats, correct order")

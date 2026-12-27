@@ -157,8 +157,10 @@ export default function ProductCard({ product, matchPercent, onAddToCart, onSave
       <div
         style={{
           position: 'relative',
-          backgroundColor: 'var(--tile)',
+          backgroundColor: hasImage ? '#ffffff' : 'var(--tile)',
           aspectRatio: '4/3',
+          padding: hasImage ? '10px' : 0,
+          borderBottom: '1px solid var(--line)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
@@ -173,7 +175,7 @@ export default function ProductCard({ product, matchPercent, onAddToCart, onSave
             width={400}
             height={300}
             onError={() => setImgError(true)}
-            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            style={{ width: '100%', height: '100%', objectFit: 'contain' }}
           />
         ) : (
           /* Tinted tile with category icon – no broken-image icon */

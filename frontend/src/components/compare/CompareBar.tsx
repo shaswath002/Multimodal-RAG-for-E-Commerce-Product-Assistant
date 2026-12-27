@@ -91,8 +91,9 @@ export default function CompareBar() {
                       width: '28px',
                       height: '28px',
                       borderRadius: '4px',
-                      objectFit: 'cover',
+                      objectFit: 'contain',
                       backgroundColor: '#ffffff',
+                      padding: '2px',
                     }}
                   />
                 ) : (

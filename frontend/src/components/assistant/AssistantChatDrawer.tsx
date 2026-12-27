@@ -759,7 +759,7 @@ function AssistantProductCard({
             src={product.image_url}
             alt={product.title}
             onError={() => setImgError(true)}
-            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            style={{ width: '100%', height: '100%', objectFit: 'contain', backgroundColor: '#ffffff', padding: '2px' }}
           />
         ) : (
           <ImageIcon size={22} color="#9ca3af" strokeWidth={1.5} />

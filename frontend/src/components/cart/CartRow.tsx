@@ -49,7 +49,7 @@ export default function CartRow({ item, onSetQty, onRemove, onMoveToSaved }: Pro
             src={item.imageUrl}
             alt={item.title}
             loading="lazy"
-            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            style={{ width: '100%', height: '100%', objectFit: 'contain', backgroundColor: '#ffffff', padding: '4px' }}
           />
         ) : (
           <Package size={28} strokeWidth={1.2} style={{ opacity: 0.35, color: 'var(--text-muted)' }} />

@@ -1,21 +1,7 @@
-import { useNavigate } from 'react-router-dom'
 import { BarChart2, ExternalLink, Zap } from 'lucide-react'
 import SearchBar from '../components/search/SearchBar'
-import Chip from '../components/ui/Chip'
-import HomeCategories from '../components/home/HomeCategories'
 import HomeRecommendations from '../components/home/HomeRecommendations'
-import HomeFeatured from '../components/home/HomeFeatured'
 import HomeTrending from '../components/home/HomeTrending'
-import { useCategories } from '../hooks/useHomeData'
-
-const DEFAULT_CHIPS = [
-  { label: 'Clothing', slug: 'clothing' },
-  { label: 'Shoes', slug: 'shoes' },
-  { label: 'Watches', slug: 'watches' },
-  { label: 'Electronics', slug: 'electronics' },
-  { label: 'Home', slug: 'home' },
-  { label: 'Beauty', slug: 'beauty' },
-]
 
 const TRUST = [
   { Icon: BarChart2, label: 'Compare store prices' },
@@ -25,21 +11,14 @@ const TRUST = [
 ]
 
 export default function Home() {
-  const navigate = useNavigate()
-  const { data: categories } = useCategories()
-
-  const chips = categories && categories.length > 0
-    ? categories.slice(0, 6)
-    : DEFAULT_CHIPS
-
   return (
     <div>
       {/* ── Hero ─────────────────────────────────────────────────── */}
       <section
-        style={{ backgroundColor: 'var(--ink-900)', paddingBottom: '80px' }}
+        style={{ backgroundColor: 'var(--ink-900)', paddingBottom: '72px' }}
         aria-label="Hero"
       >
-        <div className="container" style={{ paddingTop: '80px', textAlign: 'center' }}>
+        <div className="container" style={{ paddingTop: '72px', textAlign: 'center' }}>
           <p
             className="eyebrow"
             style={{
@@ -67,38 +46,11 @@ export default function Home() {
           <div style={{ maxWidth: 760, margin: '0 auto' }}>
             <SearchBar dark />
           </div>
-
-          {/* Category chips – navigate to /category/{slug} */}
-          <div
-            style={{
-              display: 'flex',
-              gap: '8px',
-              flexWrap: 'wrap',
-              marginTop: '1.25rem',
-              justifyContent: 'center',
-            }}
-          >
-            {chips.map((chip) => (
-              <Chip
-                key={chip.slug}
-                dark
-                onClick={() => navigate(`/category/${chip.slug}`)}
-              >
-                {chip.label}
-              </Chip>
-            ))}
-          </div>
         </div>
       </section>
 
-      {/* ── Category cards ─────────────────────────────────────────── */}
-      <HomeCategories />
-
       {/* ── Personalized recommendations / Good deals ─────────────── */}
       <HomeRecommendations />
-
-      {/* ── Featured collection ─────────────────────────────────────── */}
-      <HomeFeatured />
 
       {/* ── Trending now ─────────────────────────────────────────── */}
       <HomeTrending />

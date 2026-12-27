@@ -1,0 +1,702 @@
+[
+  {
+    "product_id": "shoes-nike-revolution-7",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-nike-downshifter-13",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-nike-pegasus-41",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-nike-air-zoom-structure-25",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-nike-winflo-11",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-nike-air-force-1-07",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-nike-court-vision-low",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-nike-air-max-sc",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-nike-dunk-low-retro",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-ultraboost-light",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-duramo-sl",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-galaxy-6",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-runfalcon-3-0",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-adizero-sl",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-stan-smith",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-superstar",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-samba-og",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-grand-court-2-0",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-adilette-aqua",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-velocity-nitro-3",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-softride-enzo",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-deviate-nitro-3",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-flyer-runner",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-smash-v2",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-suede-classic-xxi",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-rs-x",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-caven-2-0",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-palermo",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-leadcat-2-0",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-reebok-classic-leather",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-reebok-club-c-85",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-reebok-nano-x4",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-reebok-floatride-energy-5",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-asics-gel-kayano-31",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-asics-gel-nimbus-26",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-asics-gel-cumulus-26",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-asics-gt-2000-12",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-asics-gel-contend-8",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-asics-gel-excite-10",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-asics-gel-rocket-11",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-asics-novablast-4",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-new-balance-574-core",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-new-balance-327",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-new-balance-550",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-new-balance-fresh-foam-x-1080v13",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-new-balance-fuelcell-rebel-v4",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-skechers-go-walk-6",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-skechers-arch-fit",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-skechers-d-lites",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-skechers-max-cushioning-elite",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-skechers-summits",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-campus-oxyfit",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-campus-north-plus",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-campus-first",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-campus-og-03",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-campus-crysta",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-sparx-sm-648",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-sparx-sm-414",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-sparx-ss-447",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-sparx-sf-2067",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-bata-power-glide-running-shoes",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-bata-north-star-court-sneakers",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-bata-comfit-slip-on",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-bata-ambassador-formal-lace-up",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-bata-ambassador-formal-slip-on",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-red-tape-athleisure-walking-shoes",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-red-tape-leather-derby-formal",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-red-tape-casual-white-sneakers",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-red-tape-leather-chelsea-boots",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-woodland-g-40777-leather-boots",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-woodland-gc-0577108-outdoor-shoes",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-woodland-leather-outdoor-sandals",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-woodland-high-ankle-trekking-boots",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-converse-chuck-taylor-all-star-high",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-converse-chuck-taylor-all-star-low",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-converse-chuck-70-high",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-converse-run-star-hike",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-vans-old-skool",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-vans-authentic",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-vans-sk8-hi",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-vans-classic-slip-on",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-crocs-classic-clog",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-crocs-bayaband-clog",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-crocs-literide-360-clog",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-crocs-classic-flip",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-clarks-tilden-cap",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-clarks-desert-boot",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-clarks-wallabee",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-clarks-un-costa-lace",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-hush-puppies-leather-oxford-formal",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-hush-puppies-leather-penny-loafer",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-hush-puppies-leather-monk-strap",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-liberty-fortune-formal-derby",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-liberty-force-10-sports-shoes",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-liberty-gliders-casual-loafers",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_down",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-puma-anzarun-lite",
+    "is_synthetic_price_history": true,
+    "pattern": "trend_up",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-adidas-terrex-ax4",
+    "is_synthetic_price_history": true,
+    "pattern": "stable",
+    "expected_verdict": "neutral",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-campus-mike-n",
+    "is_synthetic_price_history": true,
+    "pattern": "recent_drop",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-sparx-sd-0441g",
+    "is_synthetic_price_history": true,
+    "pattern": "spike",
+    "expected_verdict": "wait",
+    "url_type": "search_link"
+  },
+  {
+    "product_id": "shoes-bata-flex-comfort-sandals",
+    "is_synthetic_price_history": true,
+    "pattern": "sale_cycle",
+    "expected_verdict": "buy_now",
+    "url_type": "search_link"
+  }
+]

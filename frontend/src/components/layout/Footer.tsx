@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import UrbanPickLogo from '../ui/UrbanPickLogo'
 
 const SHOP_LINKS = [
   { label: 'Clothing', href: '/category/clothing' },
@@ -49,15 +50,14 @@ export default function Footer() {
           <div>
             <Link
               to="/"
-              className="wordmark"
               style={{
-                color: 'var(--on-dark)',
                 textDecoration: 'none',
                 display: 'inline-block',
-                marginBottom: '0.75rem',
+                marginBottom: '0.85rem',
               }}
+              aria-label="UrbanPick home"
             >
-              URBANPICK
+              <UrbanPickLogo size="md" showTagline />
             </Link>
             <p style={{ fontSize: '0.8rem', lineHeight: 1.7, maxWidth: 240, color: 'var(--on-dark-secondary)' }}>
               UrbanPick helps you discover products with verified price confidence.
